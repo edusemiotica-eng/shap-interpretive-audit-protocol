@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+.env
+credentials.json
+service-account*.json
+*.pem
+*.key
+
+# Protected or derived participant-level data
+private/
+protected_data/
+*.sav
+real_analytic_dataset*.csv
+real_analytic_dataset*.parquet
+privacy_risk_audit_row_level*.csv
+
+# Generated model artifacts
+artifacts/*.joblib
+artifacts/*.npy

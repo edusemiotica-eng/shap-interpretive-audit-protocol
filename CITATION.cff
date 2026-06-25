@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this protocol or its reference implementation, please cite the associated article and this software release."
+title: "Multilayer SHAP Interpretive Audit Protocol"
+type: software
+version: 1.0.0
+date-released: 2026-06-25
+authors:
+  - family-names: "Rodríguez Jerez"
+    given-names: "Sergio Alejandro"
+  - family-names: "Castro Santos"
+    given-names: "Rubenia Consuelo"
+  - family-names: "Chicas"
+    given-names: "Rodrigo"
+repository-code: "https://github.com/USERNAME/shap-interpretive-audit-protocol"
+license: MIT
+keywords:
+  - explainable artificial intelligence
+  - SHAP
+  - one-hot encoding
+  - Elastic Net
+  - bootstrap stability
+  - causal inference
+  - reproducibility
+preferred-citation:
+  type: article
+  title: "Distinguishing Substantive Signal from One-Hot Encoding Artefact in SHAP-Based Explainability: A Multilayer Protocol with Application to AI Adoption Research"
+  year: 2026
+  authors:
+    - family-names: "Rodríguez Jerez"
+      given-names: "Sergio Alejandro"
+    - family-names: "Castro Santos"
+      given-names: "Rubenia Consuelo"
+    - family-names: "Chicas"
+      given-names: "Rodrigo"
