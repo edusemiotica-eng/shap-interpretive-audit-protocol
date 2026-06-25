@@ -1,9 +1,9 @@
 cff-version: 1.2.0
 message: "If you use this protocol or its reference implementation, please cite the associated article and this software release."
 title: "Multilayer SHAP Interpretive Audit Protocol"
-type: software
-version: 1.0.0
+version: 1.1.0
 date-released: 2026-06-25
+repository-code: "https://github.com/edusemiotica-eng/shap-interpretive-audit-protocol"
 authors:
   - family-names: "Rodríguez Jerez"
     given-names: "Sergio Alejandro"
