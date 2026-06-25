@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 
 message: >-
-  If you use this protocol, software, code, notebooks, or reproducibility
-  materials, please cite this software release and the associated article.
+  If you use this protocol, software, source code, notebooks, synthetic data,
+  or reproducibility materials, please cite this archived software release.
 
 title: "Multilayer SHAP Interpretive Audit Protocol"
 
@@ -13,10 +13,10 @@ abstract: >-
   in machine-learning models with one-hot encoded categorical predictors.
   The repository includes documentary-closure procedures, dummy-activation
   diagnostics, Elastic Net modelling, bootstrap stability analysis,
-  convergence assessment, a separated observational causal layer,
-  BigQuery provenance scripts, a sanitized analytical notebook, synthetic
-  reproduction data, and supporting materials for transparent and
-  responsible explainable artificial intelligence research.
+  convergence assessment, an observational causal layer, BigQuery provenance
+  scripts, a sanitized analytical notebook, synthetic reproduction data,
+  variable dictionaries, category codebooks, and supporting materials for
+  transparent and responsible explainable artificial intelligence research.
 
 authors:
   - family-names: "Rodríguez Jerez"
@@ -30,11 +30,18 @@ authors:
 
 version: "1.1.0"
 
-date-released: 2026-06-25
+date-released: "2026-06-25"
+
+doi: "10.5281/zenodo.20875479"
+
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20875479"
+    description: "Zenodo DOI for software release v1.1.0"
 
 repository-code: "https://github.com/edusemiotica-eng/shap-interpretive-audit-protocol"
 
-url: "https://github.com/edusemiotica-eng/shap-interpretive-audit-protocol"
+url: "https://doi.org/10.5281/zenodo.20875479"
 
 license: MIT
 
@@ -46,30 +53,14 @@ keywords:
   - "one-hot encoding"
   - "feature attribution"
   - "model interpretability"
+  - "interpretive audit"
   - "Elastic Net"
   - "bootstrap stability"
+  - "convergence analysis"
   - "causal inference"
+  - "AIPW"
   - "machine learning"
   - "reproducibility"
   - "responsible artificial intelligence"
-  - "interpretive audit"
-
-preferred-citation:
-  type: article
-
-  title: >-
-    Distinguishing Substantive Signal from One-Hot Encoding Artefact in
-    SHAP-Based Explainability: A Multilayer Protocol with Application to
-    AI Adoption Research
-
-  authors:
-    - family-names: "Rodríguez Jerez"
-      given-names: "Sergio Alejandro"
-
-    - family-names: "Castro Santos"
-      given-names: "Rubenia Consuelo"
-
-    - family-names: "Chicas"
-      given-names: "Rodrigo"
-
-  year: 2026
+  - "synthetic data"
+  - "BigQuery"
