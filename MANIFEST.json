@@ -1,7 +1,7 @@
 {
   "repository": "shap-interpretive-audit-protocol",
   "version": "1.2.0",
-  "generated_utc": "2026-08-10T17:48:42.329457+00:00",
+  "generated_utc": "2026-08-10T21:16:37.112316+00:00",
   "manifest_excludes": [
     ".git/",
     "MANIFEST.json",
@@ -26,8 +26,8 @@
       "bytes": 1159
     },
     "CITATION.cff": {
-      "sha256": "1b78e6301a2ac61c19af8643accef83da1974565cd8bdeb4ab6126048daee349",
-      "bytes": 1989
+      "sha256": "1a5d97782d25d3485469b7574d3fb7a9662e2bfd92aa7dfb055d7989259941ee",
+      "bytes": 2096
     },
     "LICENSE": {
       "sha256": "2e361fc0197fd918d9d1869d97c19478d64e5d157a86ba5abf630c60f4178001",
@@ -42,8 +42,8 @@
       "bytes": 821
     },
     "README.md": {
-      "sha256": "35e3d79c2f24ec6d9b57b9c62f6e2bc3bf41c0a94ce58ffc8f9475c87149ebc2",
-      "bytes": 3568
+      "sha256": "e3c600c476a7da97a1976e92e144230c9f27d6954314fa98a583da0459b5b837",
+      "bytes": 3601
     },
     "REPOSITORY_COMPLETENESS.md": {
       "sha256": "e7cc6b2d02fb9d1a80b5467f0e851a668acce7b0b0628e630701bfeaff3f4e02",

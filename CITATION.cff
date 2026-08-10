@@ -33,16 +33,19 @@ version: "1.2.0"
 
 date-released: "2026-08-10"
 
-doi: "10.5281/zenodo.20875478"
+doi: "10.5281/zenodo.21879047"
 
 identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21879047"
+    description: "Zenodo DOI for software release v1.2.0"
   - type: doi
     value: "10.5281/zenodo.20875478"
     description: "Zenodo concept DOI resolving to the latest software version"
 
 repository-code: "https://github.com/edusemiotica-eng/shap-interpretive-audit-protocol"
 
-url: "https://doi.org/10.5281/zenodo.20875478"
+url: "https://doi.org/10.5281/zenodo.21879047"
 
 license: MIT
 

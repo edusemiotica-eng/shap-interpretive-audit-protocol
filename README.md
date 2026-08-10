@@ -21,9 +21,10 @@ geographic combinations retain a residual risk of re-identification.
 
 This tree contains the executable package for v1.2.0. The archived v1.1.0
 release is historical and should not be described as an executable package.
-The version-specific v1.2.0 DOI is recorded only after Zenodo publication and
-verification; the concept DOI in the Citation section resolves to the latest
-published version.
+The reserved version-specific v1.2.0 DOI is
+https://doi.org/10.5281/zenodo.21879047. It becomes registered when the Zenodo
+record is published. The concept DOI in the Citation section resolves to the
+latest published version.
 
 ## Public package contents
 
@@ -73,8 +74,8 @@ anonymized extract under `data/DATA_ACCESS.md`.
 The version-independent Zenodo concept DOI is
 https://doi.org/10.5281/zenodo.20875478 and always resolves to the latest
 published version. The historical v1.1.0 version DOI is
-https://doi.org/10.5281/zenodo.20875479. The version-specific v1.2.0 DOI must be
-recorded after publication and verification of the new archive.
+https://doi.org/10.5281/zenodo.20875479. The reserved version-specific v1.2.0
+DOI is https://doi.org/10.5281/zenodo.21879047.
 
 ## License
 
