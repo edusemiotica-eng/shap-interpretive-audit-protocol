@@ -1,0 +1,22 @@
+data:
+  outcome: target_productividad_aumento
+  expected_rows: 312
+  expected_predictors: 35
+split:
+  test_size: 0.25
+  random_state: 42
+  stratify: true
+model:
+  estimator: logistic_regression
+  solver: saga
+  regularization: elastic_net
+  C: 0.05
+  l1_ratio: 0.1
+  class_weight: balanced
+  max_iter: 5000
+audit:
+  shap_scale: logit
+  bootstrap_replicates: 1000
+  bootstrap_seed: 2026
+  bootstrap_sample: full_analytic_sample
+  bootstrap_class_weight: null
