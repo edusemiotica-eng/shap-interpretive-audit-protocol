@@ -1,8 +1,8 @@
 .venv/
 __pycache__/
+.pytest_cache/
 *.py[cod]
 .ipynb_checkpoints/
-.pytest_cache/
 .DS_Store
 .env
 credentials.json
@@ -18,6 +18,8 @@ real_analytic_dataset*.csv
 real_analytic_dataset*.parquet
 privacy_risk_audit_row_level*.csv
 
-# Generated model artifacts
+# Generated model artifacts and local test work
 artifacts/*.joblib
 artifacts/*.npy
+work/
+tmppeerj-*/

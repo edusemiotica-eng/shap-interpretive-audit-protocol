@@ -1,0 +1,2 @@
+estimator,ate,standard_error,n,propensity_min,propensity_max,propensity_clipped_fraction
+illustrative non-cross-fitted AIPW,0.10537729107150615,0.041310308731969135,312,0.21394851645187812,0.7699451464281041,0.0

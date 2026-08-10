@@ -1,0 +1,17 @@
+{
+  "n": 312,
+  "train_n": 234,
+  "holdout_n": 78,
+  "original_predictors": 35,
+  "transformed_features": 129,
+  "bootstrap_replicates": 1000,
+  "split": "75/25 stratified; random_state=42",
+  "model": "Elastic Net logistic regression; C=0.05; l1_ratio=0.1",
+  "bootstrap_model": "full-sample auxiliary refits; unweighted class specification",
+  "data_type": "synthetic",
+  "holdout_metrics": {
+    "roc_auc": 0.591715976331361,
+    "accuracy": 0.717948717948718,
+    "balanced_accuracy": 0.6153846153846154
+  }
+}

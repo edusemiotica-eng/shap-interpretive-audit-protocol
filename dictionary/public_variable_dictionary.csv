@@ -1,0 +1,37 @@
+variable,role,public_type,description,synthetic_coding
+target_productividad_aumento,outcome,binary,Reported increase in productivity,0 or 1
+edad,predictor,categorical,Age group,Integer category 0-4
+genero,predictor,categorical,Gender category,Integer category 0-4
+nivel_educativo,predictor,categorical,Educational level,Integer category 0-4
+sector_productivo,predictor,categorical,Productive sector,Integer category 0-4
+modalidad_contratacion,predictor,categorical,Employment arrangement,Integer category 0-4
+nivel_responsabilidad,predictor,categorical,Level of job responsibility,Integer category 0-4
+tipo_decision_laboral,predictor,categorical,Type of workplace decision,Integer category 0-4
+tiempo_laboral,predictor,categorical,Employment-tenure group,Integer category 0-4
+tamano_empresa,predictor,categorical,Organization-size group,Integer category 0-4
+ubicacion_empresa,predictor,categorical,Organization-location group,Integer category 0-4
+frecuencia_uso_ia,predictor,categorical,Frequency of AI use,Integer category 0-4
+nivel_uso_ia,predictor,categorical,Level of AI use,Integer category 0-4
+antiguedad_uso_ia,predictor,categorical,Length of AI-use experience,Integer category 0-4
+dominio_habilidades_ia,predictor,categorical,Self-reported command of AI skills,Integer category 0-4
+necesidad_formacion_continua,predictor,categorical,Perceived need for continuous training,Integer category 0-4
+preparacion_academica_ia,predictor,categorical,Academic preparation for AI,Integer category 0-4
+barrera_falta_conocimiento,predictor,binary,Knowledge barrier,0 or 1
+barrera_falta_capacitacion,predictor,binary,Training barrier,0 or 1
+barrera_falta_tiempo,predictor,binary,Time barrier,0 or 1
+barrera_riesgo_perdida_empleo,predictor,binary,Perceived job-loss barrier,0 or 1
+barrera_precio_herramientas,predictor,binary,Tool-price barrier,0 or 1
+barrera_falta_acceso,predictor,binary,Access barrier,0 or 1
+barrera_politicas_restrictivas,predictor,binary,Restrictive-policy barrier,0 or 1
+barrera_resistencia_cambio,predictor,binary,Resistance-to-change barrier,0 or 1
+sin_barreras_adopcion,predictor,binary,No reported adoption barriers,0 or 1
+empresa_proporciona_recursos_ia,predictor,binary,Organization provides AI resources,0 or 1
+conciencia_organizacional_ia,predictor,categorical,Organizational AI awareness,Integer category 0-4
+impacto_ia_negocio_sin_barreras,predictor,categorical,Expected business impact without barriers,Integer category 0-4
+impacto_ia_desempeno_sin_barreras,predictor,categorical,Expected performance impact without barriers,Integer category 0-4
+preocupacion_sesgo_algoritmos,predictor,binary,Concern about algorithmic bias,0 or 1
+preocupacion_privacidad_datos,predictor,binary,Concern about data privacy,0 or 1
+preocupacion_falta_transparencia,predictor,binary,Concern about lack of transparency,0 or 1
+preocupacion_impacto_empleos,predictor,binary,Concern about employment impact,0 or 1
+ninguna_preocupacion_etica,predictor,binary,No reported ethical concern,0 or 1
+indice_autoeficacia_ia,predictor,numeric,Synthetic AI self-efficacy index,Continuous standardized fixture
